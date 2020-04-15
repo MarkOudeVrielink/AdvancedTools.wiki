@@ -1,5 +1,5 @@
 
-# Binary tree comparison
+# Collision volume comparison
 
 ***
 
@@ -8,9 +8,10 @@
 ## Description
 
 ***
-description of both octrees.
+description of both colliders.
 
-*Evaluation Proposal*:  text here
+*Evaluation Proposal*:  Implement an octree and compare the FPS using objects with different colliders (AABBs and OBBs) 
+comparing different ratios of colliders on different depths of the octree.
 
 *Relevance*: text here
 
