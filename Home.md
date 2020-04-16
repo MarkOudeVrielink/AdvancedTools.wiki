@@ -1,9 +1,9 @@
 
-# Collision volume comparison
+# AABB - OBB comparison inside an octree
 
 ***
 
--- image?
+![octree](https://imgur.com/lQRXHYJ)
 
 ## Description
 
